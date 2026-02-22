@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background: #22C1C3;
+  background: #68009c;
+  background: linear-gradient(90deg, rgba(104, 0, 156, 1) 6%, rgba(163, 11, 123, 1) 64%, rgba(128, 0, 104, 1) 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
